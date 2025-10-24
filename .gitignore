@@ -1,0 +1,14 @@
+# Python virtual environment directory
+/.venv/
+/venv/
+
+# Byte-compiled files (standard Python files to ignore)
+*.pyc
+__pycache__/
+
+# macOS files
+.DS_Store
+
+# CSV input files, outside of demos
+/csv_statements/
+/csv_subset/
